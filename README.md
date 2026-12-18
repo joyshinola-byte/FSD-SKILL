@@ -1,4 +1,4 @@
-**Student Course Management and Learning Progress Tracking System**
+## Student Course Management and Learning Progress Tracking System
 
 ## Introduction
 
